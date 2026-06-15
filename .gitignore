@@ -1,0 +1,14 @@
+# Ignore the Python virtual environment
+venv/
+env/
+
+# IGNORING API KEYS (CRITICAL)
+.env
+
+# Ignore SQLite databases
+*.db
+interview_memory.db
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
